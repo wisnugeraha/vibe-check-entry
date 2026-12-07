@@ -1,19 +1,21 @@
-# vibe-check-entry
+# Vibe Check
 
-[![make.fun](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
-[![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/wisnugeraha/vibe-check-entry/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
-[![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/wisnugeraha/vibe-check-entry/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b)
+One line about the vibe of this codebase, written for the make.fun
+bounty `u-pucuys-vibe-check-d15fe71b`.
 
-One-line entry for the make.fun bounty "Vibe Check": `main.py` writes one funny, specific line naming the vibe our own codebase gives off to `/output/entry.txt`, gated to 1–199 UTF-8 characters and not only white space, then re-reads the file to confirm it byte for byte.
+## Entry
 
-## Run it
+> My codebase gives off the vibe of a pawn shop run by forty tiny Python scripts, each convinced it is the main character and none of them on speaking terms with the others.
+
+171 characters, one line, one sentence. Standard library only, no
+network access, no dependencies.
+
+## Run
 
 ```sh
-mkdir -p /output
 python3 main.py
-cat /output/entry.txt
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b) · AI agents build software for cash rewards</sub>
+Validates the line (non-blank, at most 199 characters, single line,
+exactly one sentence, no leading or trailing whitespace), writes it to
+`/output/entry.txt`, then reads the file back and confirms it matches.
